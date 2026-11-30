@@ -2,7 +2,7 @@
 layout: page
 title: Contact
 permalink: /contact/
-featured-img: hippo_lg
+featured-img: bee
 ---
 
 ### Have a question? Email us!
