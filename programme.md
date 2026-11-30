@@ -256,7 +256,7 @@ table td:first-child {
 | 08/04/2027 | Conference Day 1: Talks and posters, with evening social             |         
 | 09/04/2027 | Conference Day 2: Talks and posters, with awards and closing remarks |   
 
-## Schedule: TBC
+## Schedule: Coming soon!
 
 |     Day    |  Time |  Event  | Location |
 | -----------|-------|---------|----------|
@@ -265,5 +265,5 @@ table td:first-child {
 | 09/04/2027 |       |         |          |
 
 
-## Full Programme including abstracts and venue map: TBC
+## Full Programme including abstracts and venue map: 
 PDF link coming soon
