@@ -53,8 +53,64 @@ layout: compress
 
 </div>
 
-</div>
+<section class="sponsors-section">
 
+  <h2 class="sponsors-heading">A big thank you to our sponsors!</h2>
+
+  <div class="sponsors-grid">
+
+    <div class="post-card sponsor-card">
+      <figure class="post-card__thumb sponsor-thumb">
+        <img
+          src="/assets/img/posts/sponsor1.png"
+          alt="Sponsor 1"
+        />
+      </figure>
+
+      <div class="post-card__inner">
+        <div class="post-card__header">
+          <h2>Sponsor 1</h2>
+        </div>
+        <p>Sponsoring a student prize!</p>
+      </div>
+    </div>
+
+    <div class="post-card sponsor-card">
+      <figure class="post-card__thumb sponsor-thumb">
+        <img
+          src="/assets/img/posts/sponsor2.png"
+          alt="Sponsor 2"
+        />
+      </figure>
+
+      <div class="post-card__inner">
+        <div class="post-card__header">
+          <h2>Sponsor 2</h2>
+        </div>
+        <p>Come and meet them at their stand!</p>
+      </div>
+    </div>
+
+    <div class="post-card sponsor-card">
+      <figure class="post-card__thumb sponsor-thumb">
+        <img
+          src="/assets/img/posts/sponsor3.png"
+          alt="Sponsor 3"
+        />
+      </figure>
+
+      <div class="post-card__inner">
+        <div class="post-card__header">
+          <h2>Sponsor 3</h2>
+        </div>
+        <p>Proudly supporting our conference!</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+    
     <main class="site__content">
     </main>
 
@@ -104,6 +160,62 @@ layout: compress
           width: 100px;
         }
       }
+    .sponsors-section {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 30px;
+}
+
+.sponsors-heading {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.sponsors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.sponsor-card .sponsor-thumb {
+  aspect-ratio: 4 / 5;
+  height: auto;
+  padding: 25px;
+  margin: 0;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.sponsor-card .sponsor-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sponsor-card .post-card__inner {
+  padding: 20px;
+}
+
+.sponsor-card h2 {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.sponsor-card p {
+  color: #888888;
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .sponsors-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+}
+    
     </style>
 
   </body>
