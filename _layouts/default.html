@@ -33,15 +33,25 @@ layout: compress
       </div>
     </div>
 
-    <div class="home-intro">
-      <p>
-        Welcome to the 2027 Spring Conference of the Association for the Study of Animal Behaviour! This year it is hosted by the Centre for Comparative and Evolutionary Psychology at the University of Portsmouth, from 7–9 April 2027.
-      </p>
+<div class="home-intro-container">
 
-      <p>
-        <strong>Join us!</strong>
-      </p>
-    </div>
+  <img src="{{ '/images/logo.png' | relative_url }}"
+       class="home-logo" alt="Conference logo">
+
+  <div class="home-intro">
+    <p>
+      Welcome to the 2027 Spring Conference of the Association for the Study of Animal Behaviour! This year it is hosted by the Centre for Comparative and Evolutionary Psychology at the University of Portsmouth, from 7–9 April 2027.
+    </p>
+
+    <p>
+      <strong>Join us!</strong>
+    </p>
+  </div>
+
+  <img src="{{ '/images/logo.png' | relative_url }}"
+       class="home-logo" alt="">
+
+</div>
 
     <main class="site__content">
     </main>
@@ -49,10 +59,19 @@ layout: compress
     {% include footer.html %}
 
     <style>
-      .home-intro {
-        max-width: 900px;
+      .home-intro-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        max-width: 1500px;
         margin: 50px auto;
         padding: 0 30px;
+      }
+
+      .home-intro {
+        max-width: 900px;
+        flex: 1;
         text-align: center;
         font-size: 1.3rem;
         line-height: 1.6;
@@ -60,6 +79,28 @@ layout: compress
 
       .home-intro p {
         margin: 0 0 1rem 0;
+      }
+
+      .home-logo {
+        width: 180px;
+        height: auto;
+        flex-shrink: 0;
+      }
+
+      @media (max-width: 768px) {
+        .home-intro-container {
+          flex-wrap: wrap;
+          gap: 20px;
+        }
+
+        .home-intro {
+          order: -1;
+          flex-basis: 100%;
+        }
+
+        .home-logo {
+          width: 100px;
+        }
       }
     </style>
 
