@@ -2,7 +2,7 @@
 layout: page
 title: Information for Attendees
 permalink: /Info-attendees/
-featured-img: giraffe_lg
+featured-img: donkey
 ---
 
 Please find on this page information regarding ASAB and/or the University of Portsmouth policy on code of conduct, equality, families, accessibility, and social media.
