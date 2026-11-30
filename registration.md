@@ -7,7 +7,7 @@ featured-img: babybaboon_lg
 
 # Registration link coming soon!
 
-To confirm your attendance, please complete the online registration form at XXXX and send you payment to the university at XXXX. When completing the registration form, there will be options to submit an abstract for an oral and/or poster presentation, otherwise you can attend the conference as a delegate. Please see "Information for Presenters" or "Information for Attendees" on the "Information" page on this website for more details. You will receive a confirmation e-mail from CCEP Portsmouth once your registration form is submitted and payment is confirmed.
+To confirm your attendance, please complete the online registration form at XXXX and send your payment to the university at XXXX. When completing the registration form, there will be options to submit an abstract for an oral and/or poster presentation, otherwise you can attend the conference as a delegate. Please see "Information for Presenters" or "Information for Attendees" on the "Information" page on this website for more details. You will receive a confirmation e-mail from CCEP Portsmouth once your registration form is submitted and payment is confirmed.
 
 ## Key Dates
 
