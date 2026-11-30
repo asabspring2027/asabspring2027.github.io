@@ -2,7 +2,7 @@
 layout: page
 title: Programme
 permalink: /programme/
-featured-img: twolion_lg
+featured-img: chimp
 ---
 
 # Plenary speakers 
