@@ -54,7 +54,7 @@ Attendees are invited to provide details of children and/or care-givers attendin
 
 
 # Accessibility 
-The conference venues are xxxxx (check this). Attendees are invited to give accessibility or disability information in advance through the registration form. They may be contacted by a member of the organising committee to discuss support arrangements to ensure that all attendees find it equally easy to participate fully in the meeting.
+The Portland Building offers step-free entrances with automatic doors, lift access to all floors, accessible toilets, clear directional signage and good lighting throughout most areas. Further information, including specific accessibility features and any limitations, can be found in <a href="(https://www.accessable.co.uk/university-of-portsmouth/access-guides/portland-building#CB0066E4-132B-A24A-8E0F-062D37CA4D5B)">this guide.</a>. Attendees are invited to give accessibility or disability information in advance through the registration form. They may be contacted by a member of the organising committee to discuss support arrangements to ensure that all attendees find it equally easy to participate fully in the meeting.
 
 # Social Media
 
