@@ -2,7 +2,7 @@
 layout: page
 title: Registration
 permalink: /registration/
-featured-img: babybaboon_lg
+featured-img: cow
 ---
 
 # Registration link coming soon!
