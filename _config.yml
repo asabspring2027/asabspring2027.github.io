@@ -29,7 +29,7 @@ navigation: # Navigation links
   - {name: 'Contact', link: '/contact'}
 
 tagline: >
-  University of Portsmouth &amp; Center for Comparative and Evolutionary Psychology
+  University of Portsmouth, Centre for Comparative and Evolutionary Psychology
 
 hero_img: posts/spring_lola.jpeg # Main background image: use the path from /assets/img/ => This will output /assets/img/posts/sleek_lg.jpg
 
