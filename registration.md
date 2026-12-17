@@ -7,7 +7,7 @@ featured-img: cow
 
 # Registration 
 
-To confirm your attendance, please complete the online registration form at (link coming soon!) and send your payment to the university at <a href="https://onlinestore.port.ac.uk/conferences-and-events/science-and-health/school-of-psychology-sport-and-health-sciences/asab-spring-conference-2027>this link!</a>. When completing the registration form, there will be options to submit an abstract for an oral and/or poster presentation, otherwise you can attend the conference as a delegate. Please see "Information for Presenters" or "Information for Attendees" on the "Information" page on this website for more details. You will receive a confirmation e-mail from CCEP Portsmouth once your registration form is submitted and payment is confirmed.
+To confirm your attendance, please complete the online registration form (link coming soon!) and send your payment to the university at <a href="https://onlinestore.port.ac.uk/conferences-and-events/science-and-health/school-of-psychology-sport-and-health-sciences/asab-spring-conference-2027">this link!</a>. When completing the registration form, there will be options to submit an abstract for an oral and/or poster presentation, otherwise you can attend the conference as a delegate. Please see "Information for Presenters" or "Information for Attendees" on the "Information" page on this website for more details. You will receive a confirmation e-mail from CCEP Portsmouth once your registration form is submitted and payment is confirmed.
 
 ## Key Dates
 
