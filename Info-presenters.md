@@ -2,7 +2,7 @@
 layout: page
 title: Information for Presenters
 permalink: /Info-presenters/
-featured-img: trb_ardilla_lg
+featured-img: trb_carpintero_1920
 ---
 
 ## Abstract submission: opens on 4th January - 15th February 2027
