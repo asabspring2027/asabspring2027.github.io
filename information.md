@@ -2,7 +2,7 @@
 layout: page
 title: Information for Presenters & Attendees
 permalink: /information/
-featured-img: trb_carpintero_1920
+featured-img: Macaca-nigra05.jpg
 ---
 
 <div class="committee-grid">
