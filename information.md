@@ -10,7 +10,7 @@ featured-img: Macaca-nigra05
   <a href="/Info-presenters/" class="post-card committee-card">
     <figure class="post-card__thumb">
         <img
-        src="/assets/img/posts/trb_iguana22_sm.jpg"
+        src="/assets/img/posts/trb_maura.jpg"
         alt="Information for Presenters"
       />
     </figure>
@@ -27,7 +27,7 @@ featured-img: Macaca-nigra05
 <a href="/Info-attendees/" class="post-card committee-card">
     <figure class="post-card__thumb">
         <img
-        src="/assets/img/posts/trb_martinete_sm.jpg"
+        src="/assets/img/posts/trb_saru.jpg"
         alt="Information for Attendees"
       />
     </figure>
