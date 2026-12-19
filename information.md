@@ -10,7 +10,7 @@ featured-img: Macaca-nigra05
   <a href="/Info-presenters/" class="post-card committee-card">
     <figure class="post-card__thumb">
         <img
-        src="/assets/img/posts/trb_saru.jpg"
+        src="/assets/img/posts/trb_capuchinbb2_sm.jpg"
         alt="Information for Presenters"
       />
     </figure>
@@ -27,7 +27,7 @@ featured-img: Macaca-nigra05
 <a href="/Info-attendees/" class="post-card committee-card">
     <figure class="post-card__thumb">
         <img
-        src="/assets/img/posts/trb_maura.jpg"
+        src="/assets/img/posts/trb_saru2.jpg"
         alt="Information for Attendees"
       />
     </figure>
@@ -43,7 +43,7 @@ featured-img: Macaca-nigra05
 <a href="/registration/" class="post-card committee-card">
     <figure class="post-card__thumb">
         <img
-        src="/assets/img/posts/trb_capuchinbb2_sm.jpg"
+        src="/assets/img/posts/trb_maura.jpg"
         alt="Registration"
       />
     </figure>
