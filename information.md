@@ -2,7 +2,7 @@
 layout: page
 title: Information for Presenters & Attendees
 permalink: /information/
-featured-img: trb-saru
+featured-img: Macaca-nigra05
 ---
 
 <div class="committee-grid">
