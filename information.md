@@ -2,7 +2,7 @@
 layout: page
 title: Information for Presenters & Attendees
 permalink: /information/
-featured-img: trb-saru.jpg
+featured-img: trb-saru
 ---
 
 <div class="committee-grid">
